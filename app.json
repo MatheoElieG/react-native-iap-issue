@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "rn-iap-tvos-repro",
+    "slug": "rn-iap-tvos-repro",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "userInterfaceStyle": "dark",
+    "isTV": true,
+    "ios": {
+      "bundleIdentifier": "com.example.rniaptvosrepro",
+      "supportsTablet": true
+    },
+    "plugins": [
+      [
+        "@react-native-tvos/config-tv",
+        {
+          "isTV": true
+        }
+      ]
+    ]
+  }
+}

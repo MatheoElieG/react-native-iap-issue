@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+
+# Native builds
+ios/
+android/
+
+# Misc
+*.log
+.DS_Store
